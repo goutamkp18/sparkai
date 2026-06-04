@@ -22,8 +22,7 @@ import {
 import { Link, useNavigate } from 'react-router-dom';
 import { parkingService } from '../services/parkingService';
 import { Booking, BookingStatus, SlotStatus, ParkingSlot } from '../types';
-
-const mapImg = '/src/assets/images/parking_navigation_map.png';
+import mapImg from '../assets/images/parking_navigation_map.png';
 
 interface Point {
   x: number;
